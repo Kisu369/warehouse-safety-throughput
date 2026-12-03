@@ -149,4 +149,4 @@ Steps can also be run one at a time: `generate_data.py` · `run_sql.py` · `boot
 
 ---
 
-**Author:** Kshitij Kumar · [@Kisu369](https://github.com/Kisu369)
+**Author:** Kshitij Kumar · [@Kisu369](https://github.com/Kisu369)  
