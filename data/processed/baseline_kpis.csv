@@ -1,0 +1,7 @@
+site_id,site_group,worker_shifts,lines_per_paid_hr,avg_cycle_sec,avg_downtime_min,downtime_share,error_rate
+S1,ergonomic,6460,49.2,56.65,109.5,0.2281,0.0219
+S2,ergonomic,5865,46.89,59.48,109.7,0.2285,0.022
+S3,control,6175,48.18,57.9,110.0,0.2293,0.0219
+S4,control,5562,45.56,61.13,109.9,0.2289,0.022
+S5,micro_breaks,5268,48.55,57.47,109.6,0.2283,0.022
+S6,forklift_zoning,5708,50.34,55.27,110.3,0.2297,0.022

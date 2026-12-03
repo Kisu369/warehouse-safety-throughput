@@ -1,0 +1,9 @@
+site_group,period,hours_worked,all_incidents,recordables,lost_time_cases,lost_days,trir,ltifr,injury_cost_inr
+control,pre,93896.0,57,22,9,62,46.86,95.85,1118687.0
+control,post,98188.0,51,25,10,94,50.92,101.85,1176135.0
+ergonomic,pre,98600.0,70,32,14,104,64.91,141.99,1775791.0
+ergonomic,post,103794.0,34,13,2,21,25.05,19.27,385887.0
+forklift_zoning,pre,45664.0,22,9,5,36,39.42,109.5,704640.0
+forklift_zoning,post,48086.0,14,5,1,2,20.8,20.8,166870.0
+micro_breaks,pre,42144.0,16,5,1,8,23.73,23.73,260488.0
+micro_breaks,post,44032.0,16,8,2,20,36.34,45.42,324651.0

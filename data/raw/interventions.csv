@@ -1,0 +1,5 @@
+site_id,intervention,start_date,capex_inr,description
+S1,ergonomic_workflow,2025-07-01,1850000,"Golden-zone slotting, lift-assist tables, 2-hour job rotation"
+S2,ergonomic_workflow,2025-07-01,1700000,"Golden-zone slotting, lift-assist tables, 2-hour job rotation"
+S5,micro_breaks,2025-07-01,0,Two mandatory 10-minute stretch breaks per shift
+S6,forklift_zoning,2025-07-01,950000,Forklift speed cap 8 km/h and segregated pedestrian walkways

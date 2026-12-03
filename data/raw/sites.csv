@@ -1,0 +1,7 @@
+site_id,site_name,group,headcount
+S1,Gurugram FC,ergonomic,42
+S2,Bhiwandi FC,ergonomic,38
+S3,Hosur FC,control,40
+S4,Kolkata FC,control,36
+S5,Jaipur FC,micro_breaks,34
+S6,Lucknow FC,forklift_zoning,37

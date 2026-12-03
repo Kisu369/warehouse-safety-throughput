@@ -1,0 +1,16 @@
+site_group,category,pre_min_per_shift,post_min_per_shift,did_min_per_shift
+ergonomic,fatigue_recovery,58.2,17.8,-51.9
+ergonomic,injury_first_aid,22.1,7.7,-14.5
+ergonomic,congestion,13.2,15.8,-0.2
+ergonomic,equipment,16.1,15.8,-0.2
+ergonomic,planned_break,0.0,0.0,0.0
+forklift_zoning,injury_first_aid,22.1,19.0,-3.2
+forklift_zoning,fatigue_recovery,59.1,70.0,-0.6
+forklift_zoning,planned_break,0.0,0.0,0.0
+forklift_zoning,equipment,15.9,16.2,0.3
+forklift_zoning,congestion,13.1,17.9,2.0
+micro_breaks,fatigue_recovery,58.6,46.1,-24.0
+micro_breaks,injury_first_aid,21.9,18.2,-3.8
+micro_breaks,congestion,13.1,15.9,0.0
+micro_breaks,equipment,16.0,16.2,0.2
+micro_breaks,planned_break,0.0,17.9,17.9

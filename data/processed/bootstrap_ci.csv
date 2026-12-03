@@ -1,0 +1,4 @@
+site_group,productivity_did_pct,productivity_ci_low,productivity_ci_high,trir_did,trir_ci_low,trir_ci_high
+ergonomic,0.1421,0.1387,0.1454,-43.9215,-77.8751,-11.616
+forklift_zoning,-0.0466,-0.0516,-0.0418,-22.6847,-59.8401,14.573
+micro_breaks,0.0349,0.0303,0.0396,8.5467,-32.7592,51.0343

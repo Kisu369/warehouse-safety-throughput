@@ -1,0 +1,4 @@
+site_group,lph_pre,lph_post,delta_treated,delta_control,did_lines_per_hr,did_pct_of_baseline
+ergonomic,48.1,53.88,5.78,-1.05,6.83,0.1421
+micro_breaks,48.55,49.19,0.64,-1.05,1.7,0.0349
+forklift_zoning,50.34,46.94,-3.4,-1.05,-2.34,-0.0466
